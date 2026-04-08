@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright, expect
 # Run with:  pytest test_herokuapp_login.py -v
 
 BASE = "https://the-internet.herokuapp.com/login"
-USER = "ahmedzafar"
+USER = "tomsmith"
 PASS = "SuperSecretPassword!"
 
 
